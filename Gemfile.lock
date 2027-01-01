@@ -135,7 +135,7 @@ GEM
       crass (~> 1.0.2)
       nokogiri (>= 1.19.5)
     mercenary (0.4.0)
-    mini_magick (5.4.0)
+    mini_magick (5.4.2)
       logger
     mini_portile2 (2.8.9)
     minitest (6.1.0)
