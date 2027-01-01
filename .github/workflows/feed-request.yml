@@ -52,7 +52,7 @@ jobs:
           ruby-version: 4.0
           bundler-cache: true
 
-      - uses: mfinelli/setup-imagemagick@v8
+      - uses: mfinelli/setup-imagemagick@v9
         if: steps.validate-issue.outputs.valid == 'true'
         with:
           cache: false
